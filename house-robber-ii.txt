@@ -1,18 +1,22 @@
 /*
  * Platform: LeetCode
- * Problem: 0
- * URL: https://leetcode.com/problems/house-robber-ii/description/
+ * Problem: test case :-
+ * URL: https://leetcode.com/problems/house-robber-ii/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-06T09:26:01.931Z
+ * Synced: 2026-12-06T09:26:47.620Z
  */
 
 class Solution {
 public:
     int rob(vector<int>& nums) {
-        
+        int n=nums.size();
+        if(n==1)    return nums[0];
+        if(n==2)    return max(nums[0],nums[1]);
+
+        int a
     }
 };
