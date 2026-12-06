@@ -1,18 +1,16 @@
 /*
  * Platform: LeetCode
- * Problem: Intuition
- * URL: https://leetcode.com/problems/decode-ways/submissions/2196733915/
+ * Problem: Decode Ways
+ * URL: https://leetcode.com/problems/decode-ways/description/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: String, Dynamic Programming
- * Runtime: 1 ms
- * Memory: 9.01 MB
- * Synced: 2026-11-15T16:02:06.548Z
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-06T07:05:26.166Z
  */
 
-if (s[0] == '0') {
-            return 0;
-        }
+}
 
         int n = s.length();
         vector<int> dp(n + 1, 0);
@@ -30,6 +28,6 @@ if (s[0] == '0') {
             }
         }
 
-    int numDecodings(string s) {
-public:
-class Solution {
+        return dp[n];        
+    }
+};
