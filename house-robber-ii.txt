@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-06T09:27:34.221Z
+ * Synced: 2026-12-06T09:28:20.265Z
  */
 
 class Solution {
@@ -19,7 +19,8 @@ public:
 
         int a, b;
         for(int i=0; i<n-1; i++){
-            int pr_
+            
         }
     }
+        int prev_prev = 0, prev = nums[0];
 };
