@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-06T09:26:47.620Z
+ * Synced: 2026-12-06T09:27:34.221Z
  */
 
 class Solution {
@@ -17,6 +17,9 @@ public:
         if(n==1)    return nums[0];
         if(n==2)    return max(nums[0],nums[1]);
 
-        int a
+        int a, b;
+        for(int i=0; i<n-1; i++){
+            int pr_
+        }
     }
 };
