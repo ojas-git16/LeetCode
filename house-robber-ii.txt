@@ -5,16 +5,12 @@
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Dynamic Programming
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-06T09:30:37.076Z
+ * Synced: 2026-12-06T09:34:03.611Z
  */
 
-public:
-    int rob(vector<int>& nums) {
-        int n=nums.size();
-        if(n==1)    return nums[0];
-        if(n==2)    return max(nums[0],nums[1]);
+if(n==2)    return max(nums[0],nums[1]);
 
         int a, b;
         for(int i=1; i<n-1; i++){
@@ -22,12 +18,16 @@ public:
         }
         int prev1 = 0, prev2 = nums[0];
             prev2=a;
-            prev1=prev2;
 
         prev1 = 0, prev2 = nums[1];
-        for(int i=2; i<n-1; i++){
-            a=max(prev1+nums[i], prev2);
-            prev2=a;
-            prev1=prev2;
+        for(int i=2; i<n; i++){
+            b=max(prev1+nums[i], prev2);
+            prev2=b;
         }
-    }
+        int n=nums.size();
+        if(n==1)    return nums[0];
+    int rob(vector<int>& nums) {
+public:
+class Solution {
+            prev1=prev2;
+            prev1=prev2;
