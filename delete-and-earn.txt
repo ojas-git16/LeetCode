@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
- * Problem: Delete and Earn
- * URL: https://leetcode.com/problems/delete-and-earn/?envType=problem-list-v2&envId=dynamic-programming
- * Language: Dynamic Programming
+ * Problem: 0
+ * URL: https://leetcode.com/problems/delete-and-earn/description/
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Hash Table, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-13T06:51:19.935Z
+ * Synced: 2026-12-06T09:35:19.075Z
  */
 
 class Solution {
