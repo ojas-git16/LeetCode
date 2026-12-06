@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-06T09:29:05.974Z
+ * Synced: 2026-12-06T09:29:51.340Z
  */
 
 class Solution {
@@ -19,8 +19,9 @@ public:
 
         int a, b;
         for(int i=1; i<n-1; i++){
-            a=max(prev1, prev)
+            a=max(prev1+nums[i], prev2);
         }
     }
         int prev1 = 0, prev2 = nums[0];
+
 };
