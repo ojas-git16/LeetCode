@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
- * Problem: House Robber II
- * URL: https://leetcode.com/problems/house-robber-ii/?envType=problem-list-v2&envId=dynamic-programming
- * Language: Dynamic Programming
+ * Problem: test case :-
+ * URL: https://leetcode.com/problems/house-robber-ii/description/
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-10-14T16:33:31.983Z
+ * Synced: 2026-12-06T08:13:37.144Z
  */
 
 class Solution {
