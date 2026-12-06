@@ -1,16 +1,18 @@
 /*
  * Platform: LeetCode
  * Problem: Decode Ways
- * URL: https://leetcode.com/problems/decode-ways/
+ * URL: https://leetcode.com/problems/decode-ways/description/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: String, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-06T07:25:52.108Z
+ * Synced: 2026-12-06T07:31:21.161Z
  */
 
-int n = s.length();
+return 0;
+        }
+
         vector<int> dp(n + 1, 0);
         dp[0] = dp[1] = 1;
 
@@ -27,9 +29,5 @@ int n = s.length();
         }
 
         return dp[n];        
-        }
-            return 0;
-        if (s[0] == '0') {
-    int numDecodings(string s) {
-public:
-class Solution {
+    }
+};
