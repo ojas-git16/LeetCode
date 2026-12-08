@@ -7,7 +7,7 @@
  * Topics: Array, Binary Search
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T07:34:58.605Z
+ * Synced: 2026-12-08T07:38:21.139Z
  */
 
 class Solution {
