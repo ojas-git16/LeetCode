@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
- * Problem: 0
+ * Problem: Hint
  * URL: https://leetcode.com/problems/single-element-in-a-sorted-array/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Binary Search
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T07:33:15.892Z
+ * Synced: 2026-12-08T07:34:58.605Z
  */
 
 class Solution {
