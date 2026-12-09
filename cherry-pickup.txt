@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 0
+ * URL: https://leetcode.com/problems/cherry-pickup/
+ * Language: Problem List
+ * Difficulty: Hard
+ * Topics: Array, Dynamic Programming, Matrix
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-09T06:45:21.259Z
+ */
+
+class Solution {
+public:
+    int cherryPickup(vector<vector<int>>& grid) {
+        
+    }
+};
