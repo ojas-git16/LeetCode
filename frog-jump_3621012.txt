@@ -1,0 +1,25 @@
+/*
+ * Platform: Coding Ninjas (Code360)
+ * Problem: Frog Jump
+ * URL: https://www.naukri.com/code360/problems/frog-jump_3621012
+ * Language: C++ (g++ 5.4)
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 37 ms
+ * Memory: N/A
+ * Synced: 2026-12-10T09:21:59.589Z
+ */
+
+#include <bits/stdc++.h> 
+using namespace std;
+ 
+int frogJump(int n, vector<int> &heights){
+    vector<int> dp(n, INT_MAX);
+    dp[0] = 0;
+    for(int i=1; i<n; i++){
+        dp[i] = min(dp[i], dp[i-1]+abs(heights[i]-heights[i-1]));
+        if(i>1)
+            dp[i] = min(dp[i], dp[i-2]+abs(heights[i]-heights[i-2]));
+    }
+    return dp[n-1];
+}
