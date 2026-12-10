@@ -1,17 +1,27 @@
 /*
  * Platform: Coding Ninjas (Code360)
- * Problem: Maximum sum of non-adjacent elements
+ * Problem: Maximum sum of non
  * URL: https://www.naukri.com/code360/problems/maximum-sum-of-non-adjacent-elements_843261
- * Language: Javascript (node v10.20.0)
- * Difficulty: Medium
+ * Language: C++ (g++ 5.4)
+ * Difficulty: Unknown
  * Topics: Uncategorized
- * Runtime: N/A
+ * Runtime: 111 ms
  * Memory: N/A
- * Synced: 2026-12-10T07:28:33.005Z
+ * Synced: 2026-12-10T09:31:36.946Z
  */
 
-function maximumNonAdjacentSum(nums) {
-    // Write your code here.
-}
+#include <bits/stdc++.h> 
+using namespace std;
+int maximumNonAdjacentSum(vector<int> &nums){
+    int n = nums.size();
+    vector<int> dp(n, 0);
  
-module.exports.maximumNonAdjacentSum = maximumNonAdjacentSum;
+    for(int i=0; i<n; i++){
+        dp[i] = max(dp[i], nums[i]);
+        if(i>1)
+            dp[i] = max(dp[i], nums[i]+dp[i-2]);
+        if(i>2)
+            dp[i] = max(dp[i], nums[i]+dp[i-3]);
+    }
+    return max(dp[n-1], dp[n-2]);
+}
