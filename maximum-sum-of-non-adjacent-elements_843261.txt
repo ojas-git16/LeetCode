@@ -1,0 +1,17 @@
+/*
+ * Platform: Coding Ninjas (Code360)
+ * Problem: Maximum sum of non-adjacent elements
+ * URL: https://www.naukri.com/code360/problems/maximum-sum-of-non-adjacent-elements_843261
+ * Language: Javascript (node v10.20.0)
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-10T07:28:33.005Z
+ */
+
+function maximumNonAdjacentSum(nums) {
+    // Write your code here.
+}
+ 
+module.exports.maximumNonAdjacentSum = maximumNonAdjacentSum;
