@@ -1,0 +1,40 @@
+/*
+ * Platform: Codeforces
+ * Problem: Status
+ * URL: https://codeforces.com/contest/2295/my
+ * Language: B - Banana Boxes
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 15 ms
+ * Memory: 0 KB
+ * Synced: 2026-12-11T15:10:52.065Z
+ */
+
+#include <bits/stdc++.h>
+using namespace std;
+ 
+int main(){
+    int t;
+    cin>>t;
+    while(t--){
+        int n;
+        cin>>n;
+        vector<pair<int,int>> arr;
+        for(int i=0; i<n; i++){
+            int x;
+            cin>>x;
+            arr.push_back({x, i});
+        }
+        if(n==1){
+            cout<<0<<endl;
+            continue;
+        }
+        int ans = 0;
+        sort(arr.begin(),arr.end(),greater<>());
+        for(int i=1; i<n; i++){
+            ans += abs(arr[i-1].second - arr[i].second);
+        }
+        cout<<ans<<endl;
+    }
+    return 0;
+}
