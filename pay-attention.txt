@@ -1,0 +1,55 @@
+/*
+ * Platform: Codeforces
+ * Problem: → Pay attention
+ * URL: https://codeforces.com/submissions/Yash_2310
+ * Language: E - Division Path
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 468 ms
+ * Memory: 65700 KB
+ * Synced: 2026-12-11T17:04:14.477Z
+ */
+
+// Source: https://usaco.guide/general/io
+
+#include <bits/stdc++.h>
+using namespace std;
+#define ll long long
+#define endl '\n'
+
+
+void solve(){
+    ll n; cin>>n;
+    string s; cin>>s;
+    int i =0;
+    ll ans=0;
+    while(i<n){
+        int j=i+1;
+        if(s[i]=='L' || s[i]=='R'){
+            while(j<n && (s[j]=='L' || s[j]=='R')){
+                if(s[j]!=s[j-1]) ans+=(j-i);
+                // cout<<"LR "<<j<<' '<<ans<<' '<<s[j]<<' '<<s[j-1]<<endl;
+                j++;
+            }
+        }
+        else {
+            while(j<n && (s[j]=='U' || s[j]=='D')){
+                if(s[j]!=s[j-1]) ans+=(j-i);
+                // cout<<"UD "<<j<<' '<<ans<<endl;
+                j++;
+            }
+        }
+        i=j;
+    }
+    cout<<ans<<endl;
+}
+
+
+int main() {
+    ios_base::sync_with_stdio(false);
+	cin.tie(NULL);
+    
+    int t=1; 
+    cin>>t;
+    while(t--) solve();
+}
