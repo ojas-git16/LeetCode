@@ -5,9 +5,9 @@
  * Language: B - Banana Boxes
  * Difficulty: Unknown
  * Topics: Uncategorized
- * Runtime: 15 ms
- * Memory: 0 KB
- * Synced: 2026-12-11T15:10:52.065Z
+ * Runtime: 218 ms
+ * Memory: 4036 KB
+ * Synced: 2026-12-11T15:14:10.539Z
  */
 
 #include <bits/stdc++.h>
@@ -29,8 +29,8 @@ int main(){
             cout<<0<<endl;
             continue;
         }
-        int ans = 0;
         sort(arr.begin(),arr.end(),greater<>());
+        int ans = arr[0].second;
         for(int i=1; i<n; i++){
             ans += abs(arr[i-1].second - arr[i].second);
         }
