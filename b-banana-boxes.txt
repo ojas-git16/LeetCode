@@ -1,0 +1,19 @@
+/*
+ * Platform: Codeforces
+ * Problem: B. Banana Boxes
+ * URL: https://codeforces.com/contest/2295/problem/B
+ * Language: GNU G++20 13.2 (64 bit, winlibs)
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-11T15:27:39.661Z
+ */
+
+3
+3
+3 1 2
+4
+4 3 2 1
+5
+1 2 3 4 5
