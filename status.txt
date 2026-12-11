@@ -2,35 +2,26 @@
  * Platform: Codeforces
  * Problem: Status
  * URL: https://codeforces.com/contest/2295/my
- * Language: B - Banana Boxes
+ * Language: C - Tedious Problem
  * Difficulty: Unknown
  * Topics: Uncategorized
- * Runtime: 218 ms
- * Memory: 724 KB
- * Synced: 2026-12-11T15:26:46.533Z
+ * Runtime: 31 ms
+ * Memory: 0 KB
+ * Synced: 2026-12-11T15:49:02.719Z
  */
 
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-    int t;
-    cin >> t;
-
-    while(t--) {
-        int n;
-        cin>>n;
-        vector<int> arr(n + 1);
-        for(int i = 1; i <= n; i++) {
-            int x;
-            cin >> x;
-            arr[x] = i;
-        }
-        int ans = abs(1 - arr[n]);
-        for(int i = n; i > 1; i--) {
-            ans += abs(arr[i] - arr[i-1]);
-        }
-        cout<<ans<<endl;
-    }
-    return 0;
-}
+7
+5 1
+1 1 1 1 1
+5 1
+2 1 1 1 1
+5 1
+3 1 1 1 1
+5 5
+1 5 2 3 5
+5 7
+1 5 12 4 50
+3 1000000000
+1000000000 999999999 999999998
+4 1000000000
+1000000000 999999999 999999998 999999997
