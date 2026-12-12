@@ -1,0 +1,25 @@
+/*
+ * Platform: LeetCode
+ * Problem: 3276. Select Cells in Grid With Maximum Score
+ * URL: https://leetcode.com/problems/select-cells-in-grid-with-maximum-score/
+ * Language: Problem List
+ * Difficulty: Hard
+ * Topics: Array, Dynamic Programming, Bit Manipulation, Matrix, Bitmask
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T16:19:37.752Z
+ */
+
+class Solution {
+public:
+    int maxProfit(vector<int>& prices) {
+        int minel=prices[0], profit=0;
+        for(int i=1; i<prices.size(); i++)
+        {
+            int gain=prices[i]-minel;
+            profit=max(profit,gain);
+            minel=min(minel,prices[i]);
+        }
+        return profit;
+    }
+};
