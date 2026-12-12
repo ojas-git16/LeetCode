@@ -1,17 +1,27 @@
 /*
  * Platform: LeetCode
- * Problem: Previous: 121. Best Time to Buy and Sell Stock
+ * Problem: 122. Best Time to Buy and Sell Stock II
  * URL: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
- * Language: Problem List Previous: 121. Best Time to Buy and Sell Stock Next: 123. Best Time to Buy and Sell Stock III
+ * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Dynamic Programming, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T16:19:09.377Z
+ * Synced: 2026-12-12T16:19:58.223Z
  */
 
-Input: prices = [7,1,5,3,6,4]
-Output: 7
-Explanation: Buy on day 2 (price = 1) and sell on day 3 (price = 5), profit = 5-1 = 4.
-Then buy on day 4 (price = 3) and sell on day 5 (price = 6), profit = 6-3 = 3.
-Total profit is 4 + 3 = 7.
+class Solution {
+public:
+    int maxProfit(vector<int>& prices) {
+        int profit = 0;
+
+        // Capture every increasing segment as profit.
+        for (int i = 1; i < static_cast<int>(prices.size()); ++i) {
+            if (prices[i] > prices[i - 1]) {
+                profit += prices[i] - prices[i - 1];
+            }
+        }
+
+        return profit;
+    }
+};
