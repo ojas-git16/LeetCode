@@ -7,7 +7,7 @@
  * Topics: brute force, greedy, sortings, *800
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T09:07:29.136Z
+ * Synced: 2026-12-13T17:53:29.287Z
  */
 
 5
