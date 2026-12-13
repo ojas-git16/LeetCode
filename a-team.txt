@@ -1,0 +1,16 @@
+/*
+ * Platform: Codeforces
+ * Problem: A. Team
+ * URL: https://codeforces.com/problemset/problem/231/A
+ * Language: GNU G++20 13.2 (64 bit, winlibs)
+ * Difficulty: Easy
+ * Topics: brute force, greedy, *800
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T16:23:54.335Z
+ */
+
+3
+1 1 0
+1 1 1
+1 0 0
