@@ -40,29 +40,29 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 
 | Coding Sheet | Solved | Total |
 | :--- | :--- | :--- |
-| Blind 75 | 23 | 75 |
-| Grind 75 | 13 | 75 |
-| Grind 169 | 17 | 169 |
-| Neetcode 150 | 25 | 150 |
-| LeetCode 75 | 4 | 75 |
-| Top Interview 150 | 20 | 150 |
-| LeetCode 100 Most Liked | 22 | 100 |
+| Blind 75 | 24 | 75 |
+| Grind 75 | 14 | 75 |
+| Grind 169 | 18 | 169 |
+| Neetcode 150 | 26 | 150 |
+| LeetCode 75 | 5 | 75 |
+| Top Interview 150 | 21 | 150 |
+| LeetCode 100 Most Liked | 23 | 100 |
 | SQL 50 | 0 | 50 |
-| Strivers A2Z DSA Sheet | 28 | 455 |
-| Striver SDE Sheet | 21 | 191 |
-| Love Babbar Sheet | 14 | 445 |
+| Strivers A2Z DSA Sheet | 29 | 455 |
+| Striver SDE Sheet | 22 | 191 |
+| Love Babbar Sheet | 15 | 445 |
 | Code Army Sheet | 0 | 726 |
 | GFG 160 | 0 | 160 |
 | CSES Problem Set | 0 | 300 |
 | InterviewBit Sets | 0 | 200 |
-| Nishant Chahar 151 | 4 | 151 |
-| Kushal Vijay Patterns | 4 | 100 |
-| DSA by Shradha Didi & Aman Bhaiya | 4 | 403 |
-| Fraz DSA Sheet | 4 | 279 |
-| AlgoMaster 75 | 4 | 75 |
-| 6 Companies 30 Days | 4 | 90 |
-| Striver 79 | 4 | 79 |
-| Atharva Patil's 150 Sheet | 4 | 150 |
+| Nishant Chahar 151 | 5 | 151 |
+| Kushal Vijay Patterns | 5 | 100 |
+| DSA by Shradha Didi & Aman Bhaiya | 5 | 403 |
+| Fraz DSA Sheet | 5 | 279 |
+| AlgoMaster 75 | 5 | 75 |
+| 6 Companies 30 Days | 5 | 90 |
+| Striver 79 | 5 | 79 |
+| Atharva Patil's 150 Sheet | 5 | 150 |
 | AlgoMaster 300 | 3 | 300 |
 | Arsh DSA Sheet | 0 | 287 |
 | Neetcode 250 | 0 | 250 |
