@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: 1 ms
  * Memory: N/A
- * Synced: 2026-12-13T13:22:13.129Z
+ * Synced: 2026-12-13T13:23:03.125Z
  */
 
 class Solution {
