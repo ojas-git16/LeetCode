@@ -1,0 +1,19 @@
+/*
+ * Platform: Codeforces
+ * Problem: A. Line Trip
+ * URL: https://codeforces.com/problemset/problem/1901/A
+ * Language: GNU G++20 13.2 (64 bit, winlibs)
+ * Difficulty: Easy
+ * Topics: greedy, math, *800
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T16:13:23.176Z
+ */
+
+3
+3 7
+1 2 5
+3 6
+1 2 5
+1 10
+7
