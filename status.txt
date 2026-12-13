@@ -5,9 +5,9 @@
  * Language: 1899A - Game with Integers
  * Difficulty: Unknown
  * Topics: Uncategorized
- * Runtime: 15 ms
+ * Runtime: 31 ms
  * Memory: 0 KB
- * Synced: 2026-12-13T17:35:03.928Z
+ * Synced: 2026-12-13T17:57:08.208Z
  */
 
 #include <bits/stdc++.h>
@@ -17,7 +17,7 @@ int main(){
     int t;      cin>>t;
     while(t--){
         int n; cin>>n;
-        if(n%3 == 0)        cout<<"First"<<endl;
+        if(n%3 != 0)        cout<<"First"<<endl;
         else                cout<<"Second"<<endl;
     }
     return 0;
