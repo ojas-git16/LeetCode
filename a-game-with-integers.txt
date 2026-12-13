@@ -1,0 +1,19 @@
+/*
+ * Platform: Codeforces
+ * Problem: A. Game with Integers
+ * URL: https://codeforces.com/problemset/problem/1899/A
+ * Language: GNU G++20 13.2 (64 bit, winlibs)
+ * Difficulty: Easy
+ * Topics: games, math, number theory, *800
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T17:08:53.242Z
+ */
+
+6
+1
+3
+5
+100
+999
+1000
