@@ -1,27 +1,24 @@
 /*
  * Platform: Codeforces
  * Problem: Status
- * URL: https://codeforces.com/contest/2295/my
- * Language: C - Tedious Problem
+ * URL: https://codeforces.com/problemset/status?my=on
+ * Language: 1899A - Game with Integers
  * Difficulty: Unknown
  * Topics: Uncategorized
- * Runtime: 31 ms
+ * Runtime: 0 ms
  * Memory: 0 KB
- * Synced: 2026-12-11T16:07:11.180Z
+ * Synced: 2026-12-13T17:32:16.940Z
  */
 
-7
-5 1
-1 1 1 1 1
-5 1
-2 1 1 1 1
-5 1
-3 1 1 1 1
-5 5
-1 5 2 3 5
-5 7
-1 5 12 4 50
-3 1000000000
-1000000000 999999999 999999998
-4 1000000000
-1000000000 999999999 999999998 999999997
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int t;      cin>>t;
+    while(t--){
+        int n; cin>>n;
+        if(n%3 == 0)        cout<<"FIRST"<<endl;
+        else                cout<<"SECOND"<<end;
+    }
+    return 0;
+}
