@@ -6,8 +6,8 @@
  * Difficulty: Medium
  * Topics: Array, Dynamic Programming
  * Runtime: 1 ms
- * Memory: N/A
- * Synced: 2026-12-13T13:23:03.125Z
+ * Memory: 16.28 MB
+ * Synced: 2026-12-13T13:38:35.198Z
  */
 
 class Solution {
