@@ -1,0 +1,13 @@
+/*
+ * Platform: Codeforces
+ * Problem: A. Soldier and Bananas
+ * URL: https://codeforces.com/problemset/problem/546/A
+ * Language: GNU G++20 13.2 (64 bit, winlibs)
+ * Difficulty: Easy
+ * Topics: brute force, implementation, math, *800
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-13T16:25:07.317Z
+ */
+
+3 17 4
