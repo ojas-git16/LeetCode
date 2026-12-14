@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1049. Last Stone Weight II
+ * URL: https://leetcode.com/problems/last-stone-weight-ii/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-14T18:40:13.845Z
+ */
+
+class Solution {
+public:
+    int lastStoneWeightII(vector<int>& stones) {
+        
+    }
+};
