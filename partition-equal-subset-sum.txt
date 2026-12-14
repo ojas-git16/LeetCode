@@ -1,0 +1,18 @@
+/*
+ * Platform: LeetCode
+ * Problem: 0
+ * URL: https://leetcode.com/problems/partition-equal-subset-sum/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-14T18:15:25.202Z
+ */
+
+class Solution {
+public:
+    bool canPartition(vector<int>& nums) {
+        
+    }
+};
