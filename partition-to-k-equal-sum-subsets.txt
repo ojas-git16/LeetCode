@@ -7,26 +7,23 @@
  * Topics: Array, Dynamic Programming, Backtracking, Bit Manipulation, Memoization, Bitmask
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T18:41:09.165Z
+ * Synced: 2026-12-14T18:45:26.405Z
  */
 
-continue;
+sum += nums[i];
 
-            // Skip duplicate choices at the same level
-            if(i > start && nums[i] == nums[i - 1] && !used[i - 1])
-                continue;
+        if(sum % k != 0)
+            return false;
 
-            if(used[i])
+        target = sum / k;
 
-        for(int i = start; i < nums.size(); i++) {
+        sort(nums.rbegin(), nums.rend());
 
-            return func(nums, used, target, k - 1, 0, 0);
-        if(sum == target)
-            return true;
+        if(nums[0] > target)
+            return false;
 
+        vector<bool> used(n, false);
 
-        if(k == 1)
-    bool func(vector<int>& nums, vector<bool>& used, int target, int k,
-              int sum, int start) {
-public:
-class Solution {
+        return func(nums, used, target, k, 0, 0);
+    }
+};
