@@ -1,19 +1,18 @@
 /*
  * Platform: LeetCode
- * Problem: 0
+ * Problem: 1049. Last Stone Weight II
  * URL: https://leetcode.com/problems/last-stone-weight-ii/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-15T17:28:14.189Z
+ * Synced: 2026-12-15T17:31:07.245Z
  */
 
-Input: stones = [2,7,4,1,8,1]
-Output: 1
-Explanation:
-We can combine 2 and 4 to get 2, so the array converts to [2,7,1,8,1] then,
-we can combine 7 and 8 to get 1, so the array converts to [2,1,1,1] then,
-we can combine 2 and 1 to get 1, so the array converts to [1,1,1] then,
-we can combine 1 and 1 to get 0, so the array converts to [1], then that's the optimal value.
+class Solution {
+public:
+    int lastStoneWeightII(vector<int>& stones) {
+        
+    }
+};
