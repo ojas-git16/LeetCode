@@ -7,27 +7,27 @@
  * Topics: Array, Dynamic Programming, Backtracking, Bit Manipulation, Memoization, Bitmask
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-15T06:20:19.319Z
+ * Synced: 2026-12-15T06:21:49.266Z
  */
 
-if(func(nums, used, target, k, sum + nums[i], i + 1))
-
-            used[i] = true;
-
-                continue;
-            if(sum + nums[i] > target)
-
-                continue;
+continue;
             if(i > start && nums[i] == nums[i - 1] && !used[i - 1])
-            // Skip duplicate choices at the same level
-
                 continue;
-            if(used[i])
 
+            // Skip duplicate choices at the same level
         for(int i = start; i < nums.size(); i++) {
 
-            return func(nums, used, target, k - 1, 0, 0);
+            if(used[i])
         if(sum == target)
+            return func(nums, used, target, k - 1, 0, 0);
+
 
             return true;
         if(k == 1)
+
+            if(sum + nums[i] > target)
+                continue;
+
+            used[i] = true;
+
+            if(func(nums, used, target, k, sum + nums[i], i + 1))
