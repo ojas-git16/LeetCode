@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming, Backtracking, Bit Manipulation, Memoization, Bitmask
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-15T06:21:49.266Z
+ * Synced: 2026-12-15T06:25:50.937Z
  */
 
 continue;
@@ -15,19 +15,19 @@ continue;
                 continue;
 
             // Skip duplicate choices at the same level
-        for(int i = start; i < nums.size(); i++) {
-
             if(used[i])
-        if(sum == target)
-            return func(nums, used, target, k - 1, 0, 0);
-
-
-            return true;
-        if(k == 1)
-
             if(sum + nums[i] > target)
                 continue;
 
             used[i] = true;
 
             if(func(nums, used, target, k, sum + nums[i], i + 1))
+                return true;
+
+            used[i] = false;
+        }
+
+        return false;
+    }
+
+    bool canPartitionKSubsets(vector<int>& nums, int k) {
