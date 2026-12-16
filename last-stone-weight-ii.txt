@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-16T05:07:07.172Z
+ * Synced: 2026-12-16T05:45:25.209Z
  */
 
 class Solution {
