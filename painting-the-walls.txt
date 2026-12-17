@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
- * Problem: Painting the Walls
+ * Problem: 0
  * URL: https://leetcode.com/problems/painting-the-walls/solutions/3650465/0-1-knapsack-by-votrubac-xidy/
  * Language: Problem List
  * Difficulty: Hard
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T06:19:25.134Z
+ * Synced: 2026-12-17T15:16:32.820Z
  */
 
 class Solution {
