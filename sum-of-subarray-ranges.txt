@@ -1,0 +1,32 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2104. Sum of Subarray Ranges
+ * URL: https://leetcode.com/problems/sum-of-subarray-ranges/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-20T18:23:24.938Z
+ */
+
+class Solution {
+public:
+    vector <int> ng(vector<int> v){
+        stack <int> st;
+        vector <int> ans(v.size(),v.size());
+        for(int i=v.size()-1; i>=0; i--){
+            while(!st.empty() && v[st.top()]<=v[i])
+                st.pop();
+            if(!st.empty())     ans[i]=st.top();
+            st.push(i);
+        }
+        return ans;
+    }
+    vector <int> pg(vector<int> v){
+        stack <int> st;
+        vector <int> ans(v.size(),-1);
+        for(int i=0; i<v.size(); i++){
+            while(!st.empty() && v[st.top()]<v[i])
+                st.pop();
+            if(!st.empty())     ans[i]=st.top();
