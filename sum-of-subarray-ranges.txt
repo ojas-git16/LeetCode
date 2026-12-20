@@ -7,26 +7,28 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-20T18:23:24.938Z
+ * Synced: 2026-12-20T18:24:21.492Z
  */
 
-class Solution {
-public:
-    vector <int> ng(vector<int> v){
+return ans;
+    }
+    vector <int> ns(vector<int> v){
         stack <int> st;
         vector <int> ans(v.size(),v.size());
         for(int i=v.size()-1; i>=0; i--){
-            while(!st.empty() && v[st.top()]<=v[i])
+            while(!st.empty() && v[st.top()]>=v[i])
                 st.pop();
             if(!st.empty())     ans[i]=st.top();
             st.push(i);
         }
         return ans;
     }
-    vector <int> pg(vector<int> v){
+    vector <int> ps(vector<int> v){
         stack <int> st;
         vector <int> ans(v.size(),-1);
         for(int i=0; i<v.size(); i++){
-            while(!st.empty() && v[st.top()]<v[i])
+            while(!st.empty() && v[st.top()]>v[i])
                 st.pop();
             if(!st.empty())     ans[i]=st.top();
+            st.push(i);
+        }
