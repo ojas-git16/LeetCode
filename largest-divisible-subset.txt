@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
- * Problem: 0
+ * Problem: 368. Largest Divisible Subset
  * URL: https://leetcode.com/problems/largest-divisible-subset/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-20T18:10:24.985Z
+ * Synced: 2026-12-20T18:15:25.084Z
  */
 
 class Solution {
