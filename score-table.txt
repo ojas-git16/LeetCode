@@ -2,34 +2,75 @@
  * Platform: Codeforces
  * Problem: → Score table
  * URL: https://codeforces.com/contest/2304/my
- * Language: B - The Last Piece
+ * Language: D - Ooowl
  * Difficulty: Unknown
  * Topics: Uncategorized
- * Runtime: 15 ms
+ * Runtime: 0 ms
  * Memory: 0 KB
- * Synced: 2026-12-22T15:10:29.644Z
+ * Synced: 2026-12-22T16:13:52.769Z
  */
 
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
+
+void solve(){
+    int n, k;
+    cin>>n>>k;
+    string s;
+    cin>>s;
+
+    int l = -1, w = -1, o = -1;
+    for(int i=n-1; i>=0; i--){
+        if(s[i] == 'l' && l==-1){
+            l = i;
+        }
+        else if(s[i] == 'w' && l!=-1 && w==-1){
+            w = i;
+        }
+        else if(s[i] == 'o' && l!=-1 && w!=-1 && o==-1){
+            o = i;
+        }
+    }
+    if(l==-1){
+        k--;
+    }
+    
+}
 
 int main(){
     int t; cin>>t;
     while(t--){
-        string s; cin>>s;
-        int n = s.size();
-        if(s[n-1] == 'L'){
-            cout<<-1<<endl;
-            continue;
-        }
-        long long len = 1;
-        for(int i=n-1; i>=0; i--){
-            if(s[i]=='L')
-                len += (len+1);
-            else
-                len += 1;
-        }
-        cout<<len<<endl;
+        solve();
     }
     return 0;
+}
+
+
+void solve() {
+    int n, k;
+    cin >> n >> k;
+    string s;
+    cin >> s;
+
+    int last_l = s.rfind('l');
+
+    int ans = 0;
+    int cnt_o = 0;
+
+    for (int i = 0; i <= n - 2; ++i) {
+        if (i >= 1) {
+            int cost = (s[i] != 'w') + (i < last_l ? 0 : 1);
+            if (cost <= k) {
+                int total_o = min(i, cnt_o + (k - cost));
+                if (total_o >= 1) {
+                    ans = max(ans, total_o + 2);
+                }
+            }
+        }
+        if (s[i] == 'o') {
+            cnt_o++;
+        }
+    }
+
+    cout << ans << "\n";
 }
