@@ -1,0 +1,35 @@
+/*
+ * Platform: Codeforces
+ * Problem: → Score table
+ * URL: https://codeforces.com/contest/2304/my
+ * Language: B - The Last Piece
+ * Difficulty: Unknown
+ * Topics: Uncategorized
+ * Runtime: 15 ms
+ * Memory: 0 KB
+ * Synced: 2026-12-22T15:10:29.644Z
+ */
+
+#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int t; cin>>t;
+    while(t--){
+        string s; cin>>s;
+        int n = s.size();
+        if(s[n-1] == 'L'){
+            cout<<-1<<endl;
+            continue;
+        }
+        long long len = 1;
+        for(int i=n-1; i>=0; i--){
+            if(s[i]=='L')
+                len += (len+1);
+            else
+                len += 1;
+        }
+        cout<<len<<endl;
+    }
+    return 0;
+}
